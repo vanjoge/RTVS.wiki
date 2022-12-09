@@ -4,6 +4,6 @@
 [对讲/HTTPS/WSS配置支持](./RTVS配置HTTPS支持)
 
 ## FAQ
-![./FAQ](FAQ)
+![FAQ](./FAQ)
 ## 其他
 [RTVS如何接入非1078/28181设备](./RTVS如何接入非1078-28181设备)
